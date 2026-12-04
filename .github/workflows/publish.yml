@@ -8,7 +8,7 @@ on:
 
 jobs:
   publish:
-    uses: wetransform/gha-workflows/.github/workflows/dockerfile-publish.yml@v2.1.0
+    uses: wetransform/gha-workflows/.github/workflows/dockerfile-publish.yml@9b8749509fa0a3ddfbaffa46aa7d73db7a446519 # v4.10.0
     with:
       image: wetransform/postfix
       tag: latest
